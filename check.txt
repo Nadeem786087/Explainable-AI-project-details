@@ -1,0 +1,10 @@
+Train and holdout (455, 30) (114, 30) {'logisticregression__C': 0.1}
+ROC AUC 0.9950 | balanced accuracy 0.9454
+Rows true, columns predicted. Benign first, malignant second.
+[[71  1]
+ [ 4 38]]
+worst texture mean AUC drop 0.0076
+mean texture mean AUC drop 0.0053
+worst radius mean AUC drop 0.0022
+radius error mean AUC drop 0.0018
+worst smoothness mean AUC drop 0.0017
